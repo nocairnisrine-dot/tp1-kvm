@@ -1,0 +1,8 @@
+Static hostname: srv-source
+Machine ID: 98081ca709984e3c8b334d23690bda66
+Operating System: Rocky Linux 9.9 (Blue Onyx)
+Kernel: Linux 5.14.0-741.22.1.el9_9.x86_64
+IP (ens3): 192.168.122.233/24
+Version: Version applicative TP1 : v1
+SSH ED25519: 256 SHA256:keW+rCUn0ISnoq7af+SQqL3e4R14/GP3t/1tIp4N+lA no comment (ED25519)
+qemu-guest-agent: active (running)

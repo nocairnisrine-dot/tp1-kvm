@@ -1,0 +1,9 @@
+Distribution, version et architecture : Invité Linux / Rocky Linux (TP1 KVM/libvirt), architecture x86_64
+Date et identifiant de version : 2026-12-10 | Version applicative TP1 : v1 (/opt/tp1/version.txt)
+Format et capacité virtuelle : qcow2, taille virtuelle 15 GiB (taille réelle 2.38 GiB)
+Logiciels installés et rôle prévu : OS serveur avec SSH (sshd), outil de test/clonage et fichier témoin /opt/tp1/version.txt
+Type de firmware, contrôleurs et réseau : Firmware=BIOS (SeaBIOS), contrôleur/bus=virtio, réseau=default (virtio)
+Somme de contrôle (SHA-256) : c54855fbe7ce757fa816582e6773da97371aa574528104867f45f5418517a357
+Statut : Capture non généralisée (machine-id, nom d'hôte et identifiants non réinitialisés)
+Comptes et données : Compte tuser et données/fichiers du TP (dont /opt/tp1/version.txt)
+Procédure de réimportation : Copier/convertir srv-source-capture.qcow2 vers un disque dédié, créer une VM via virt-install --import avec même firmware/réseau/disque, vérifier OS et /opt/tp1/version.txt, puis arrêter la VM.

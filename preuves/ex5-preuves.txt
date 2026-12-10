@@ -1,0 +1,20 @@
+=== DHCP leases ===
+ Expiry Time           MAC address         Protocol   IP address           Hostname     Client ID or DUID
+--------------------------------------------------------------------------------------------------------------
+ 2026-12-10 14:05:49   52:54:00:ac:ba:a5   ipv4       192.168.122.233/24   srv-source   01:52:54:00:ac:ba:a5
+
+=== domifaddr agent ===
+ Name       MAC address          Protocol     Address
+-------------------------------------------------------------------------------
+ lo         00:00:00:00:00:00    ipv4         127.0.0.1/8
+ -          -                    ipv6         ::1/128
+ ens3       52:54:00:ac:ba:a5    ipv4         192.168.122.233/24
+ -          -                    ipv6         fe80::5054:ff:feac:baa5/64
+
+=== domifaddr lease ===
+ Name       MAC address          Protocol     Address
+-------------------------------------------------------------------------------
+ vnet2      52:54:00:ac:ba:a5    ipv4         192.168.122.233/24
+
+=== source.xml ===
+-rw-r--r--. 1 nesrine nesrine 5.4K Dec 10 13:04 /home/nesrine/tp1-kvm/preuves/source.xml
