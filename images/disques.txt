@@ -1,0 +1,2 @@
+rocky-vm01.qcow2 (conservé en local, exclu par .gitignore)
+rocky-vm02.qcow2 (conservé en local, exclu par .gitignore)
