@@ -2,3 +2,8 @@
 *.qcow2
 *.img
 *.log
+
+# Gros fichiers d'images et disques KVM
+*.iso
+*.qcow2
+*.img
