@@ -1,2 +1,2 @@
-rocky-vm01.qcow2 (conservé en local, exclu par .gitignore)
-rocky-vm02.qcow2 (conservé en local, exclu par .gitignore)
+rocky-vm01.qcow2 (présent en local, exclu de Git via *.qcow2 / limite 100 Mo)
+rocky-vm02.qcow2 (présent en local, exclu de Git via *.qcow2 / limite 100 Mo)
